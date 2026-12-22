@@ -1,5 +1,5 @@
 # Hi, I'm Numan 👋
-Full-stack software engineer with ~4 years of experience, based in Pakistan.
+Full-stack software engineer with ~5 years of experience, based in Pakistan.
 
 - Building web apps with React/Next.js, Vue, Node/NestJS and PostgreSQL
 - Experience with FinTech platforms, access management and third-party integrations
